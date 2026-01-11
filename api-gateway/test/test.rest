@@ -1,0 +1,36 @@
+### Crear película
+POST http://localhost:3000/api/movies
+Content-Type: application/json
+
+{
+  "title": "Matrix",
+  "director": "carlos alcantara",
+  "genre": "Sci-Fi",
+  "duration" : 120,
+  "releaseDate" : "2026-01-11T10:00:00"
+}
+
+###
+
+### Listar películas
+GET http://localhost:3000/api/movies
+
+###
+
+### Obtener por ID
+GET http://localhost:3000/api/movies/6aa61b7a-033e-410d-b508-61324ac5b99d
+
+###
+
+### Actualizar
+PATCH http://localhost:3000/api/movies/6aa61b7a-033e-410d-b508-61324ac5b99d
+Content-Type: application/json
+
+{
+  "title": "Matrix Reloaded"
+}
+
+###
+
+### Eliminar
+DELETE http://localhost:3000/api/movies/6aa61b7a-033e-410d-b508-61324ac5b99d
